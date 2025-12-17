@@ -18,7 +18,7 @@ uvloop = {version = "*", markers = "sys_platform != 'win32'"}
 playwright = "*"
 camoufox = {version = "0.4.11", extras = ["geoip"]}
 cryptography = "==42.0.5"
-aiohttp = "~=3.9.5"
+aiohttp = "~=3.12.14"
 requests = "==2.31.0"
 pyjwt = "==2.8.0"
 Flask = "==3.0.3"
